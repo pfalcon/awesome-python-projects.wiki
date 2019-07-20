@@ -1,3 +1,4 @@
+* https://github.com/EarlGray/ext2py - Readonly EXT2 filesystem driver
 * https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
 
 ## Lightweight
