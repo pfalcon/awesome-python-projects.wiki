@@ -1,5 +1,14 @@
 * https://github.com/EarlGray/ext2py - Readonly EXT2 filesystem driver
+* https://github.com/alcarithemad/zfsp - ZFS, in Python, without reading the original C
+* https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
+* https://github.com/darius/tailbiter - Self-compiling compiler of a Python subset. Just enough Python to Python in Python
+* https://github.com/sdiehl/numpile - A tiny 1000 line LLVM-based numeric JIT for  Python code
+* https://github.com/ShivamSarodia/ShivyC - C compiler created in Python
 * https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
+* https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
+* https://github.com/sammdu/pyimgscan - Take any phone-taken picture and turn it into a document scan
+
+
 
 ## Lightweight
 
