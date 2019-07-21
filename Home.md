@@ -8,7 +8,7 @@
 * https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
 * https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
 * https://github.com/sammdu/pyimgscan - Take any phone-taken picture and turn it into a document scan
-
+* https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
 
 
 ## Lightweight
