@@ -1,17 +1,22 @@
 * https://github.com/EarlGray/ext2py - Readonly EXT2 filesystem driver
 * https://github.com/alcarithemad/zfsp - ZFS, in Python, without reading the original C
+
 * https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
+
 * https://github.com/darius/tailbiter - Self-compiling compiler of a Python subset. Just enough Python to Python in Python
 * https://github.com/sdiehl/numpile - A tiny 1000 line LLVM-based numeric JIT for  Python code
 * https://github.com/ShivamSarodia/ShivyC - C compiler created in Python
+
 * https://github.com/benhoyt/pygit - Just enough git (written in Python) to create a repo and push to GitHub
 * https://github.com/dulwich/dulwich - Pure-Python Git implementation
 * https://github.com/gitpython-developers/GitPython - GitPython is a python library used to interact with Git repositories
+
 * https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
 * https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
 * https://github.com/sammdu/pyimgscan - Take any phone-taken picture and turn it into a document scan
-* https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
 
+* https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
+* https://github.com/eerimoq/soundid - "Sound identification"
 
 ## Lightweight
 
