@@ -6,6 +6,7 @@
 * https://github.com/darius/tailbiter - Self-compiling compiler of a Python subset. Just enough Python to Python in Python
 * https://github.com/sdiehl/numpile - A tiny 1000 line LLVM-based numeric JIT for  Python code
 * https://github.com/ShivamSarodia/ShivyC - C compiler created in Python
+* https://github.com/campagnola/pycca - x86/x64 codegen and alpha C compiler written in Python
 * https://github.com/windelbouwman/ppci-mirror - A compiler for ARM, X86, MSP430, xtensa and more implemented in pure Python
 
 * https://github.com/benhoyt/pygit - Just enough git (written in Python) to create a repo and push to GitHub
