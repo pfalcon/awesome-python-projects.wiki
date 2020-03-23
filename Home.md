@@ -19,6 +19,7 @@
 
 * https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
 * https://github.com/eerimoq/soundid - "Sound identification"
+* https://github.com/prompt-toolkit/pyvim - Pure Python Vim clone
 
 ## Lightweight
 
