@@ -5,6 +5,9 @@
 * https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
 * https://github.com/andrewromanenco/pyjvm - Java Virtual Machine implemented in pure Python (GPL3)
 * https://github.com/gkbrk/python-jvm-interpreter - Java Virtual Machine implementation in Python (AGPL3)
+* https://github.com/ronyhe/pyjvm - JVM implementation in Python  (MIT)
+* https://github.com/Relph1119/JVMByPython (Chinese)
+* https://github.com/5A59/Zvm (Chinese, Apache2)
 
 ## Compilers
 * https://github.com/darius/tailbiter - Self-compiling compiler of a Python subset. Just enough Python to Python in Python
