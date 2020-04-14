@@ -1,8 +1,12 @@
 * https://github.com/EarlGray/ext2py - Readonly EXT2 filesystem driver
 * https://github.com/alcarithemad/zfsp - ZFS, in Python, without reading the original C
 
+== VMs/CPU Emulators ==
 * https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
+* https://github.com/andrewromanenco/pyjvm - Java Virtual Machine implemented in pure Python (GPL3)
+* https://github.com/gkbrk/python-jvm-interpreter - Java Virtual Machine implementation in Python (AGPL3)
 
+== Compilers ==
 * https://github.com/darius/tailbiter - Self-compiling compiler of a Python subset. Just enough Python to Python in Python
 * https://github.com/sdiehl/numpile - A tiny 1000 line LLVM-based numeric JIT for  Python code
 * https://github.com/ShivamSarodia/ShivyC - C compiler created in Python
