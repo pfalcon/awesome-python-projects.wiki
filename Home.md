@@ -23,13 +23,21 @@
 * https://github.com/campagnola/pycca - x86/x64 codegen and alpha C compiler written in Python
 * https://github.com/windelbouwman/ppci-mirror - A compiler for ARM, X86, MSP430, xtensa and more implemented in pure Python
 
+## System tools
+* GNU Coreutils reimplemented in Python:
+  * https://bazaar.launchpad.net/~hanz/pycoreutils/trunk/files - original project, last update in 2011. [PyPI](https://pypi.org/project/pycoreutils/)
+  * https://github.com/davidfischer/pycoreutils - Fork 1
+  * https://github.com/jaraco/cmdix - Fork 2
+* https://github.com/mozilla/pymake - make implementation in Python
+* https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
+
+## Editors
+* https://github.com/prompt-toolkit/pyvim - Pure Python Vim clone
+
 ## Multimedia
 * https://github.com/sammdu/pyimgscan - Take any phone-taken picture and turn it into a document scan
 * https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
 * https://github.com/eerimoq/soundid - "Sound identification"
-
-* https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
-* https://github.com/prompt-toolkit/pyvim - Pure Python Vim clone
 
 ## Lightweight
 
