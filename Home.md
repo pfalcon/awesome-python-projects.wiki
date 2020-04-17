@@ -1,5 +1,12 @@
+## File systems
 * https://github.com/EarlGray/ext2py - Readonly EXT2 filesystem driver
 * https://github.com/alcarithemad/zfsp - ZFS, in Python, without reading the original C
+
+## File formats and data storage
+* https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
+* https://github.com/benhoyt/pygit - Just enough git (written in Python) to create a repo and push to GitHub
+* https://github.com/dulwich/dulwich - Pure-Python Git implementation
+* https://github.com/gitpython-developers/GitPython - GitPython is a python library used to interact with Git repositories
 
 ## VMs/CPU Emulators
 * https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
@@ -16,16 +23,12 @@
 * https://github.com/campagnola/pycca - x86/x64 codegen and alpha C compiler written in Python
 * https://github.com/windelbouwman/ppci-mirror - A compiler for ARM, X86, MSP430, xtensa and more implemented in pure Python
 
-* https://github.com/benhoyt/pygit - Just enough git (written in Python) to create a repo and push to GitHub
-* https://github.com/dulwich/dulwich - Pure-Python Git implementation
-* https://github.com/gitpython-developers/GitPython - GitPython is a python library used to interact with Git repositories
-
-* https://github.com/mikeboers/zipseer - ZIP archives library in pure Python
-* https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
+## Multimedia
 * https://github.com/sammdu/pyimgscan - Take any phone-taken picture and turn it into a document scan
-
 * https://github.com/worldveil/dejavu - Audio fingerprinting and recognition in Python
 * https://github.com/eerimoq/soundid - "Sound identification"
+
+* https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
 * https://github.com/prompt-toolkit/pyvim - Pure Python Vim clone
 
 ## Lightweight
