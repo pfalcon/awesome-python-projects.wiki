@@ -26,8 +26,9 @@
 ## System tools
 * GNU Coreutils reimplemented in Python:
   * https://bazaar.launchpad.net/~hanz/pycoreutils/trunk/files - original project, last update in 2011. [PyPI](https://pypi.org/project/pycoreutils/)
-  * https://github.com/davidfischer/pycoreutils - Fork 1
-  * https://github.com/jaraco/cmdix - Fork 2
+    * https://github.com/davidfischer/pycoreutils - Fork 1
+    * https://github.com/jaraco/cmdix - Fork 2
+  * https://github.com/honestly-nuts/Scuffed-Utils - GPLv2
 * https://github.com/mozilla/pymake - make implementation in Python
 * https://github.com/luser/pym4 - m4 implementation in Python
 * https://github.com/joaompinto/pylibcontainer - An OCI Runtime Specification implementation library in Python
