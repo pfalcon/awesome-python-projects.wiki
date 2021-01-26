@@ -8,6 +8,9 @@
 * https://github.com/dulwich/dulwich - Pure-Python Git implementation
 * https://github.com/gitpython-developers/GitPython - GitPython is a python library used to interact with Git repositories
 
+## Databases and data storage
+* https://github.com/whoosh-community/whoosh - Whoosh is a fast, featureful full-text indexing and searching library implemented in pure Python. 
+
 ## VMs/CPU Emulators
 * https://github.com/deadsy/py_z80 - A Python emulator for the Z80 CPU
 * https://github.com/andrewromanenco/pyjvm - Java Virtual Machine implemented in pure Python (GPL3)
